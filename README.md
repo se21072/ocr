@@ -6,11 +6,10 @@
 
 ## 1. 環境のアクティベート
 
-まず、ツールを実行するために仮想環境を有効化（アクティベート）します。
-
+まず、ツールを実行するために仮想環境を作成/有効化（アクティベート）します。
 ```bash
-cd /home/mikamipc3/projectmanage
-source venv/bin/activate
+python3 -m venv ocr-env
+source ocr-env/bin/activate
 ```
 
 ※ もし仮想環境に必要なライブラリが不足している場合は、以下を実行してください。
